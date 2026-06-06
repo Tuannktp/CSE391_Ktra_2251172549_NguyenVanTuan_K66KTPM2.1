@@ -1,0 +1,37 @@
+[
+    {
+       "id": 1,
+       "task": "Go to the gym",
+       "priority": "High",
+       "status": "To Do",
+       "progrerssCode": "todo"
+    },
+    {
+       "id": 2,
+       "task": "Read the book",
+       "priority": "Low",
+       "status": "Done",
+       "progrerssCode": "done"
+    },
+    {
+       "id": 3,
+       "task": "Go to marhet",
+       "priority": "Medium",
+       "status": "In Progress",
+       "progrerssCode": "progress-half"
+    },
+    {
+       "id": 4,
+       "task": "Learn Bootstrap 5",
+       "priority": "Lơ",
+       "status": "To Do",
+       "progrerssCode": "todo"
+    },
+    {
+       "id": 5,
+       "task": "Go to the cinema",
+       "priority": "Low",
+       "status": "To Do",
+       "progrerssCode": "todo"
+    }
+]
